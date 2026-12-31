@@ -108,6 +108,12 @@ ALLOW_INSECURE_WS=false
 
 Expliciete omgevingsvariabelen hebben **voorrang** op `.env`.
 
+### Projecten CLI-integratie
+
+MindGit kan de agent vragen een beschikbare repositorymap te registreren in Projecten CLI. Schakel dit per node in MindGit in en stel daar de systeemgebruiker in. De agent moet daadwerkelijk als die gebruiker draaien; hij schakelt niet zelf over naar een andere gebruiker. De gebruiker moet toegang hebben tot de map en tot zijn eigen Projecten CLI-configuratie. Let op eventuele systemd-beperkingen zoals `ProtectHome` en `ReadWritePaths`.
+
+Installeer op de node de versie van Projecten CLI met het niet-interactieve `register`-commando (Node.js 20+). Als de binary niet in de service-PATH staat, zet op de agent `PROJECTEN_CLI_PATH` op het absolute pad. `XDG_CONFIG_HOME` wordt gerespecteerd. De registratie gebruikt de repositorynaam als projectnaam en de MindGit-groep als categorie; de beschrijving blijft leeg. Fouten worden afzonderlijk van de Git-taak aan MindGit teruggegeven.
+
 ---
 
 ## CLI
