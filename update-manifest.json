@@ -1,12 +1,12 @@
 {
   "name": "@mindgit/agent",
-  "version": "2.1.0",
-  "generatedAt": "2026-12-31T01:52:14.589Z",
+  "version": "2.1.1",
+  "generatedAt": "2026-12-31T01:58:06.414Z",
   "files": {
     "index.js": "0c38fc49a5dd6079461beafb07fae2636ac80c3934a9c9f7f56b8561479ebd29",
     "lib/agent-protocol.js": "41a97d070af330d972bc9ef0d54e52b1f70eada108eed80cf4e50a65f423d51c",
-    "package-lock.json": "b886d08f9e8b66a353d3e6132abf9c33e408588429410e6d2d42d1f430dcd5d0",
-    "package.json": "797ef60d2d2f80b17f90519bc933047a810f6f7509e18f3978354bac8da2d483",
+    "package-lock.json": "385553b9a9b24e205df324564943665482c4c1c567dd77df87b8f8f7767e3a15",
+    "package.json": "e00d76b664e404fe7383594f1978efa2562a3469c85118fbab22e31749456885",
     "src/agent.js": "3693646ddb4b6eabe122ef2f61285cc0ec56450d3097a3f40ad0e48a60552ea1",
     "src/cli.js": "4d342c9b9ad52fdcabaafcfc7e81bdd2cbbfe7df4bbe847b1283a50715fe4873",
     "src/config.js": "974ef2b413c3a9eaf78077718f58d5393dc605f2245e9f37ecaae4f9b905bdc5",
