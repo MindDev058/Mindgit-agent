@@ -146,7 +146,9 @@ function runOnce(args, opts) {
       if (external) external.removeEventListener('abort', onExternalAbort);
       resolve({
         success: code === 0,
-        stdout: stdout.trim(),
+        // Ook stdout redacten: git kan tokens echo'en (bijv. remote-URL's met
+        // ingebedde credentials via `git remote -v` of clone-foutmeldingen).
+        stdout: redactString(stdout.trim()),
         stderr: redactString(stderr.trim()),
         code,
         timedOut,
